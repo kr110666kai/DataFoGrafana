@@ -1,0 +1,7 @@
+[
+  { "value":"1",
+    "text":"Text 1", 
+    "ina_ref":"https://github.com/kr110666kai/DataFoGrafana/blob/a11b85ed3679644fcbfc0a27eb88636279ff41b9/data/test1/ina_timestamp.csv", 
+    "pzem_ref":"https://github.com/kr110666kai/DataFoGrafana/blob/a11b85ed3679644fcbfc0a27eb88636279ff41b9/data/test1/pzem_timestamp.csv"
+  }
+]
